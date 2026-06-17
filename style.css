@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background: #e8e8e8;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+  color: #222;
+}
+
+.resume-container {
+  max-width: 800px;
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.resume-header {
+  background: #1a1a2e;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.header-left h1 {
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+.header-left .title {
+  font-size: 1.1rem;
+  color: #e94560;
+  margin-top: 0.25rem;
+}
+
+.header-right p {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.resume-section {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #eee;
+}
+
+.resume-section h2 {
+  font-size: 1.3rem;
+  color: #1a1a2e;
+  border-bottom: 2px solid #e94560;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.experience-item,
+.education-item {
+  margin-bottom: 1.25rem;
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.exp-header h3 {
+  font-size: 1.1rem;
+  color: #1a1a2e;
+}
+
+.exp-date {
+  font-size: 0.85rem;
+  color: #666;
+  font-style: italic;
+}
+
+.exp-company {
+  color: #e94560;
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+}
+
+.resume-section ul {
+  padding-left: 1.25rem;
+}
+
+.resume-section ul li {
+  margin-bottom: 0.25rem;
+  font-size: 0.95rem;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skills-grid span {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 0.35rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.print-btn,
+.download-btn {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  margin-right: 0.75rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.print-btn {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.download-btn {
+  background: #e94560;
+  color: #fff;
+}
+
+.print-btn:hover {
+  background: #2d2d4a;
+}
+
+.download-btn:hover {
+  background: #c73a52;
+}
+
+/* Print styles */
+@media print {
+  body {
+    background: #fff;
+    padding: 0;
+  }
+
+  .resume-container {
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .no-print {
+    display: none;
+  }
+
+  .resume-section {
+    padding: 0.75rem 1.5rem;
+  }
+}

@@ -3,12 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>creative-resume</title>
+  <title>Creative Resume - John Doe</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>creative-resume</h1>
-  <p>A single-page resume site with print-friendly CSS and downloadable PDF version</p>
+  <div class="resume-container">
+    <header class="resume-header">
+      <div class="header-left">
+        <h1>John Doe</h1>
+        <p class="title">Full-Stack Developer</p>
+      </div>
+      <div class="header-right">
+        <p>📧 john@example.com</p>
+        <p>📱 +1 (555) 123-4567</p>
+        <p>📍 San Francisco, CA</p>
+        <p>🔗 github.com/johndoe</p>
+      </div>
+    </header>
+
+    <section class="resume-section">
+      <h2>Professional Summary</h2>
+      <p>Experienced full-stack developer with 5+ years building scalable web applications. Proficient in JavaScript, PHP, and cloud deployments. Passionate about clean code and user experience.</p>
+    </section>
+
+    <section class="resume-section">
+      <h2>Work Experience</h2>
+      <div class="experience-item">
+        <div class="exp-header">
+          <h3>Senior Developer</h3>
+          <span class="exp-date">2023 - Present</span>
+        </div>
+        <p class="exp-company">TechCorp Inc.</p>
+        <ul>
+          <li>Led a team of 5 developers on a customer-facing SaaS platform</li>
+          <li>Reduced page load time by 40% through performance optimization</li>
+          <li>Implemented CI/CD pipeline reducing deployment time by 60%</li>
+        </ul>
+      </div>
+      <div class="experience-item">
+        <div class="exp-header">
+          <h3>Web Developer</h3>
+          <span class="exp-date">2021 - 2023</span>
+        </div>
+        <p class="exp-company">StartupXYZ</p>
+        <ul>
+          <li>Built RESTful APIs serving 10K+ daily users</li>
+          <li>Developed responsive frontend components using vanilla JS</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2>Education</h2>
+      <div class="education-item">
+        <h3>B.S. Computer Science</h3>
+        <p>University of California, Berkeley | 2018 - 2022</p>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>PHP</span>
+        <span>MySQL</span>
+        <span>Node.js</span>
+        <span>Git</span>
+        <span>Docker</span>
+        <span>REST APIs</span>
+        <span>Linux</span>
+      </div>
+    </section>
+
+    <section class="resume-section no-print">
+      <button class="print-btn" onclick="window.print()">🖨️ Print / Save as PDF</button>
+      <a class="download-btn" href="#" onclick="downloadPDF()">📥 Download PDF</a>
+    </section>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
